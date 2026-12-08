@@ -28,10 +28,6 @@ uvx indipyweb
 
 If installed into a virtual environment, it can be run with:
 
-indipyweb [options]
-
-or with
-
 python -m indipyweb [options]
 
 This will create a configuration file holding user information in the working directory (an sqlite database file), and will run a web server on localhost:8000. Connect with a browser, and initially use the default created user, with username admin and password password! - note the exclamation mark.
@@ -114,6 +110,8 @@ This package does not provide the INDI service, that requires drivers to interfa
 
 ## indipyserver
 
+A Python INDI server, serves INDI drivers on a port.
+
 https://github.com/bernie-skipole/indipyserver
 
 https://pypi.org/project/indipyserver/
@@ -121,6 +119,10 @@ https://pypi.org/project/indipyserver/
 https://indipyserver.readthedocs.io
 
 ## indipydriver
+
+Package with classes used to create INDI drivers.
+
+These are used with your code to control or read your instruments and interface with an INDI server.
 
 https://github.com/bernie-skipole/indipydriver
 
@@ -130,6 +132,26 @@ https://indipydriver.readthedocs.io
 
 ## indipyterm
 
+A terminal INDI client.
+
 https://github.com/bernie-skipole/indipyterm
 
 https://pypi.org/project/indipyterm/
+
+## indipygui
+
+Tkinter based GUI client.
+
+https://github.com/bernie-skipole/indipygui
+
+https://pypi.org/project/indipygui
+
+## indipyclient
+
+A Python package providing classes which operate client connectivity to a serving port. Used by the above clients.
+
+https://github.com/bernie-skipole/indipyclient
+
+https://pypi.org/project/indipyclient
+
+https://indipyclient.readthedocs.io
