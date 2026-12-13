@@ -99,6 +99,11 @@ And you could then run uvicorn directly with
 
 uvicorn main:app
 
+## DNS Issue
+
+Note that if you have this web service running on a device on your local LAN, and try to connect to it with Firefox using the device name in the URL you may get problems. On the other hand, using Chromium should work fine.
+
+My understanding is that Firefox uses its own DNS connection rather than your router, one way around this is to use the IP address of your device rather than the device name.
 
 ## Security
 
